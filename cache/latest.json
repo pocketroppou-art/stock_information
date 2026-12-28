@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:13:00",
+  "generated_at": "2026-12-28T10:57:47",
   "universe": 67,
   "with_data": 67,
   "liquid": 67,
@@ -14,12 +14,12 @@
       "vol": 17.6,
       "mdd": 10.1,
       "beta": -0.0,
-      "per": 15.9,
-      "pbr": 1.49,
-      "div": 2.96,
-      "turnover_oku": 301.4,
-      "last": 182.2,
-      "stop": 167.6
+      "per": 15.8,
+      "pbr": 1.48,
+      "div": 2.93,
+      "turnover_oku": 289.2,
+      "last": 181.5,
+      "stop": 167.0
     },
     {
       "code": "1928",
@@ -29,12 +29,12 @@
       "vol": 21.3,
       "mdd": 16.3,
       "beta": 0.0,
-      "per": 8.5,
+      "per": 8.6,
       "pbr": 0.97,
-      "div": 4.43,
-      "turnover_oku": 113.6,
-      "last": 3268.0,
-      "stop": 3006.6
+      "div": 4.41,
+      "turnover_oku": 107.6,
+      "last": 3267.0,
+      "stop": 3005.6
     },
     {
       "code": "2502",
@@ -46,10 +46,10 @@
       "beta": 0.0,
       "per": 14.6,
       "pbr": 0.84,
-      "div": 2.93,
-      "turnover_oku": 98.0,
-      "last": 1781.5,
-      "stop": 1639.0
+      "div": 2.92,
+      "turnover_oku": 89.0,
+      "last": 1775.5,
+      "stop": 1633.5
     },
     {
       "code": "9433",
@@ -61,25 +61,25 @@
       "beta": -0.0,
       "per": 15.4,
       "pbr": 2.14,
-      "div": 2.84,
-      "turnover_oku": 268.4,
-      "last": 2899.5,
-      "stop": 2667.5
+      "div": 2.83,
+      "turnover_oku": 230.0,
+      "last": 2891.0,
+      "stop": 2659.7
     },
     {
       "code": "7751",
       "name": "キヤノン",
       "sector": "Technology",
       "safety": 78.4,
-      "vol": 23.8,
+      "vol": 23.7,
       "mdd": 18.7,
       "beta": 0.0,
-      "per": 12.8,
-      "pbr": 1.27,
-      "div": 3.18,
-      "turnover_oku": 146.8,
-      "last": 5056.0,
-      "stop": 4651.5
+      "per": 12.7,
+      "pbr": 1.26,
+      "div": 3.16,
+      "turnover_oku": 138.8,
+      "last": 5034.0,
+      "stop": 4631.3
     }
   ],
   "stop_loss_pct": 8.0,
