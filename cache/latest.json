@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:29:28",
+  "generated_at": "2026-12-31T11:14:58",
   "universe": 67,
   "with_data": 67,
   "liquid": 67,
@@ -10,16 +10,16 @@
       "code": "9432",
       "name": "日本電信電話",
       "sector": "Communication Services",
-      "safety": 89.6,
+      "safety": 89.1,
       "vol": 17.8,
       "mdd": 10.1,
       "beta": -0.0,
       "per": 16.3,
       "pbr": 1.53,
       "div": 2.93,
-      "turnover_oku": 284.2,
-      "last": 187.4,
-      "stop": 172.4
+      "turnover_oku": 292.7,
+      "last": 187.5,
+      "stop": 172.5
     },
     {
       "code": "1928",
@@ -30,11 +30,11 @@
       "mdd": 16.3,
       "beta": 0.0,
       "per": 8.7,
-      "pbr": 1.0,
+      "pbr": 0.99,
       "div": 4.32,
-      "turnover_oku": 102.5,
-      "last": 3369.0,
-      "stop": 3099.5
+      "turnover_oku": 105.7,
+      "last": 3352.0,
+      "stop": 3083.8
     },
     {
       "code": "2502",
@@ -44,12 +44,12 @@
       "vol": 23.9,
       "mdd": 14.9,
       "beta": 0.0,
-      "per": 14.9,
-      "pbr": 0.84,
+      "per": 14.3,
+      "pbr": 0.83,
       "div": 2.98,
-      "turnover_oku": 82.7,
-      "last": 1775.0,
-      "stop": 1633.0
+      "turnover_oku": 85.5,
+      "last": 1759.0,
+      "stop": 1618.3
     },
     {
       "code": "9433",
@@ -62,9 +62,9 @@
       "per": 15.6,
       "pbr": 2.17,
       "div": 2.84,
-      "turnover_oku": 214.2,
-      "last": 2939.5,
-      "stop": 2704.3
+      "turnover_oku": 219.1,
+      "last": 2940.0,
+      "stop": 2704.8
     },
     {
       "code": "7751",
@@ -74,12 +74,12 @@
       "vol": 23.7,
       "mdd": 18.7,
       "beta": 0.0,
-      "per": 12.7,
-      "pbr": 1.26,
+      "per": 12.6,
+      "pbr": 1.25,
       "div": 3.2,
-      "turnover_oku": 134.2,
-      "last": 5023.0,
-      "stop": 4621.2
+      "turnover_oku": 139.1,
+      "last": 4987.0,
+      "stop": 4588.0
     }
   ],
   "stop_loss_pct": 8.0,
